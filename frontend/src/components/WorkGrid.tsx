@@ -119,20 +119,20 @@ const CORE_PROJECTS: Project[] = [
   */
   {
     id: 6,
-    title: "Kode Pagi Studio",
-    category: "Commercial Platform & Quote Engine",
-    subtitle: "Next.js 16 · Supabase RLS · Server-Recomputed Pricing · pdf-lib A4 Export",
-    outcome_metric: "46 Passing Tests · Live Quotation & WhatsApp Checkout",
+    title: "Geopetak Web",
+    category: "Spatial AI & GIS",
+    subtitle: "Vue 3 · Three.js Canvas · 3-Layer Spatial X-Ray · GSAP (Aerial Photo Sample)",
+    outcome_metric: "3-Layer X-Ray · Cadastre Calibrated",
     image_url: null,
-    link: "https://kopas-website.vercel.app/",
-    year: "2026",
+    link: null,
+    year: "2025",
     sort_order: 5,
     is_featured: false,
     case_study: {
-      problem: "Agency pricing and delivery schedules often hide behind vague contact forms, causing slow scoping and untrusted client estimates.",
-      thinking: "Engineered a bilingual storefront where server-side Supabase rules recompute fixed IDR totals, proportional working-day schedules, and negotiation terms.",
-      execution: "Next.js 16 App Router, TypeScript, Tailwind CSS v4, Supabase Postgres RLS + rate limiting, pdf-lib 2-page A4 export, and Playwright/Vitest TDD.",
-      result: "46 automated tests passing, deterministic working-day math across 9 service tiers, zero browser-tampered prices, and instant WhatsApp + PDF handover.",
+      problem: "Traditional tabular real estate data conceals structural, underground, and valuation risks from property analysts.",
+      thinking: "Designed a 3-layer spatial X-Ray interface revealing aerial satellite, monochrome infrastructure, and vector cadastral mesh layers, using a real-world Aerial Photo case study as the primary sample dataset.",
+      execution: "Vue 3, Three.js canvas, GSAP interactive reveal, and custom GIS coordinate shaders calibrated against high-resolution Aerial Photo samples.",
+      result: "Sub-second multi-layer inspection, clear infrastructure visibility, and streamlined spatial analysis verified across municipal cadastre data.",
     },
   },
   {
@@ -356,25 +356,30 @@ export default function WorkGrid({ projects }: WorkGridProps) {
     }
 
     if (project.id === 6) {
-      // 06: Kode Pagi Studio — Productized Agency & Quote Engine (Cream Square)
+      // 06: Geopetak Web (Spatial AI & GIS) (Cream Square)
       return (
-        <div className="relative w-full h-full overflow-hidden bg-gradient-to-br from-[#FDE8D3] via-[#f7f4ee] to-[#efece4] flex flex-col items-center justify-center p-6 text-center select-none group-hover:scale-[1.01] transition-transform duration-500 border border-[var(--wire)]">
-          <div className="relative z-10 flex flex-col items-center gap-3">
+        <div className="relative w-full h-full overflow-hidden bg-gradient-to-br from-[#f7f4ee] via-[#efece4] to-[#e5e0d5] flex flex-col items-center justify-center p-6 text-center select-none group-hover:scale-[1.01] transition-transform duration-500 border border-[var(--wire)]">
+          <div className="absolute inset-0 flex items-center justify-center opacity-35 group-hover:opacity-50 transition-opacity">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/kodepagi-mark.png"
-              alt="Kode Pagi Studio Logo"
-              width={48}
-              height={44}
+              src="/images/geopetak-cover.webp"
+              alt="Bekasi Aerial Photo Sample"
+              width={960}
+              height={586}
               loading="lazy"
               decoding="async"
-              className="h-11 w-auto object-contain drop-shadow-xs"
+              className="w-full h-full object-cover filter contrast-125"
             />
-            <div className="font-serif text-3xl font-bold tracking-tight text-[#172536] drop-shadow-sm">KODE PAGI STUDIO</div>
-            <div className="font-mono text-xs text-[#575B61] tracking-widest uppercase">NEXT.JS 16 · SUPABASE RLS · PDF-LIB A4</div>
-            <div className="px-3 py-1 rounded-[2px] bg-[#FD9653]/25 border border-[#172536]/30 text-[#172536] font-mono text-[11px] font-semibold tracking-wider flex items-center gap-1.5 shadow-sm">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#BD3E22]"></span>
-              QUOTE ENGINE RUNTIME ↗
+          </div>
+          <div className="absolute inset-0 bg-gradient-to-t from-[#efece4]/90 via-transparent to-transparent"></div>
+          <div className="relative z-10 flex flex-col items-center gap-3">
+            <div className="w-12 h-12 rounded-[3px] bg-emerald-950/15 border border-emerald-700/30 flex items-center justify-center shadow-sm backdrop-blur-sm">
+              <span className="font-mono text-sm font-bold text-emerald-800">GIS</span>
+            </div>
+            <div className="font-mono text-xs text-[#6e6a62] tracking-widest uppercase">BEKASI AERIAL PHOTO SAMPLE · 3-LAYER X-RAY</div>
+            <div className="px-3 py-1 rounded-[2px] bg-emerald-800/10 border border-emerald-800/30 text-emerald-900 font-mono text-[11px] font-semibold tracking-wider flex items-center gap-1.5 shadow-sm backdrop-blur-sm">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-800"></span>
+              SPATIAL VIEWER ↗
             </div>
           </div>
         </div>
@@ -507,47 +512,67 @@ export default function WorkGrid({ projects }: WorkGridProps) {
             type="button"
             onClick={() => setOtherWorkOpen((v) => !v)}
             aria-expanded={otherWorkOpen}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[var(--s1)] hover:bg-[var(--wire)] border border-[var(--wire)] rounded-[2px] font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--text)] cursor-pointer transition-colors"
+            className="inline-flex items-center gap-2.5 px-4 py-2 bg-[var(--s1)] hover:bg-[var(--wire)] border border-[var(--wire)] rounded-[3px] font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--text)] cursor-pointer transition-colors"
           >
+            <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)]"></span>
             <span>Other work</span>
-            <span className="text-[var(--accent)]">{otherWorkOpen ? "−" : "+"}</span>
+            <span className="text-[var(--accent)] text-xs leading-none">{otherWorkOpen ? "−" : "+"}</span>
           </button>
-          <span className="sec-ct">2 External Links</span>
+          <span className="sec-ct">2 Live Deployments</span>
         </div>
         {otherWorkOpen && (
-          <div className="grid grid-cols-1 md:grid-cols-2 border-t border-[var(--wire)] bg-[var(--s1)]">
-            <a
-              href="https://room-resv.vercel.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-between gap-4 px-6 py-5 border-b md:border-b-0 md:border-r border-[var(--wire)] hover:bg-[var(--bg)] transition-colors no-underline text-[var(--text)]"
-            >
-              <div>
-                <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[var(--accent2)] mb-1">
-                  Web App · Vercel + Upstash Redis
+          <div className="px-[18px] sm:px-[52px] py-6 border-t border-[var(--wire)] bg-[var(--s1)]">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <a
+                href="https://room-resv.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex flex-col justify-between gap-4 p-6 bg-[var(--bg)] border border-[var(--wire)] hover:border-[var(--accent)] rounded-[4px] transition-all duration-200 hover:-translate-y-0.5 no-underline text-[var(--text)]"
+              >
+                <div className="space-y-2">
+                  <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-[var(--accent2)]">
+                    Web App · Vercel + Upstash Redis
+                  </div>
+                  <div className="font-serif text-[22px] font-semibold leading-snug">
+                    Delta Indonesia Group — Sistem Reservasi Ruangan
+                  </div>
+                  <p className="text-[13px] text-[var(--muted)] leading-relaxed m-0">
+                    Visual room &amp; training timeline with slot takeover requests, role tags, and reservation log export.
+                  </p>
                 </div>
-                <div className="font-serif text-[20px] font-semibold">
-                  Delta Indonesia Group — Sistem Reservasi Ruangan
+                <div className="flex items-center justify-between pt-3 border-t border-[var(--wire)]">
+                  <span className="font-mono text-[11px] text-[var(--muted)]">room-resv.vercel.app</span>
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] bg-[var(--s1)] border border-[var(--wire)] group-hover:border-[var(--accent)] font-mono text-[11px] font-semibold text-[var(--accent)]">
+                    Visit Live ↗
+                  </span>
                 </div>
-              </div>
-              <span className="font-mono text-xs text-[var(--accent)] shrink-0">↗</span>
-            </a>
-            <a
-              href="https://kopas-website.vercel.app/en"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-between gap-4 px-6 py-5 hover:bg-[var(--bg)] transition-colors no-underline text-[var(--text)]"
-            >
-              <div>
-                <div className="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[var(--accent2)] mb-1">
-                  Productized Agency · Storefront
+              </a>
+
+              <a
+                href="https://kopas-website.vercel.app/en"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex flex-col justify-between gap-4 p-6 bg-[var(--bg)] border border-[var(--wire)] hover:border-[var(--accent)] rounded-[4px] transition-all duration-200 hover:-translate-y-0.5 no-underline text-[var(--text)]"
+              >
+                <div className="space-y-2">
+                  <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-[var(--accent2)]">
+                    Productized Agency · Storefront
+                  </div>
+                  <div className="font-serif text-[22px] font-semibold leading-snug">
+                    Kode Pagi Studio — Fixed-Price Websites, Brands &amp; SaaS
+                  </div>
+                  <p className="text-[13px] text-[var(--muted)] leading-relaxed m-0">
+                    Fixed-price digital studio storefront with interactive configurator and live quotation engine.
+                  </p>
                 </div>
-                <div className="font-serif text-[20px] font-semibold">
-                  Kode Pagi Studio — Fixed-Price Websites, Brands &amp; SaaS
+                <div className="flex items-center justify-between pt-3 border-t border-[var(--wire)]">
+                  <span className="font-mono text-[11px] text-[var(--muted)]">kopas-website.vercel.app</span>
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] bg-[var(--s1)] border border-[var(--wire)] group-hover:border-[var(--accent)] font-mono text-[11px] font-semibold text-[var(--accent)]">
+                    Visit Live ↗
+                  </span>
                 </div>
-              </div>
-              <span className="font-mono text-xs text-[var(--accent)] shrink-0">↗</span>
-            </a>
+              </a>
+            </div>
           </div>
         )}
       </section>
