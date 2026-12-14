@@ -1526,23 +1526,22 @@
     </div>
     -->
 
-    <!-- 06 Geopetak Aerial AI -->
-    <div class="wc" data-category="ai" role="button" tabindex="0" style="cursor:pointer;" onclick="if(!event.target.closest('a'))openCase(6)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCase(6)}">
-      <div class="wph">
-        <svg width="48" height="48" viewBox="0 0 48 48" class="ph-s">
-          <circle cx="24" cy="24" r="18" />
-          <path d="M6 24h36M24 6c4 6 6 12 6 18s-2 12-6 18c-4-6-6-12-6-18s2-12 6-18z" />
-        </svg>
-        <span class="wph-lbl">Geopetak Aerial AI · Spatial Raster Analysis</span>
+    <!-- 06 Kode Pagi Studio -->
+    <div class="wc" data-category="fullstack" role="button" tabindex="0" style="cursor:pointer;" onclick="if(!event.target.closest('a'))openCase(6)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCase(6)}">
+      <div class="wph" style="position:relative; overflow:hidden; background:linear-gradient(135deg,#FDE8D3,#efece4);">
+        <img src="images/kodepagi-mark.png" alt="Kode Pagi Studio" loading="lazy" decoding="async"
+          style="position:relative; z-index:2; height:42px; width:auto; object-fit:contain;" />
+        <div style="position:relative; z-index:2; font-family:var(--display); font-size:24px; font-weight:700; color:#172536;">KODE PAGI STUDIO</div>
+        <span class="wph-lbl" style="position:relative; z-index:2; color:#575B61;">NEXT.JS 16 · SUPABASE RLS · PDF-LIB A4</span>
       </div>
       <div class="wo">
         <span class="w-num">06</span>
-        <div class="w-cat" style="font-size:12px; font-weight:bold; color:var(--accent2); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:4px;">Spatial AI &amp; GIS Analytics</div>
-        <div class="w-title" style="font-size:24px; margin-bottom:4px;">Geopetak Aerial AI</div>
-        <div class="w-sub" style="font-size:13px; color:#B0ADA5; margin-bottom:6px;">Vue 3 · Spatial AI X-Ray · GSAP · Aerial Rasters · Aerial Sample</div>
+        <div class="w-cat" style="font-size:12px; font-weight:bold; color:var(--accent2); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:4px;">Commercial Platform &amp; Quote Engine</div>
+        <div class="w-title" style="font-size:24px; margin-bottom:4px;">Kode Pagi Studio</div>
+        <div class="w-sub" style="font-size:13px; color:#B0ADA5; margin-bottom:6px;">Next.js 16 · Supabase RLS · Server-Recomputed Pricing · pdf-lib A4 Export</div>
         <div style="display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:10.5px; font-weight:bold; color:var(--accent2); background:var(--wire); padding:2px 8px; border-radius:2px; margin-bottom:12px;">
           <span style="width:5px; height:5px; border-radius:50%; background:var(--accent);"></span>
-          <span>3-Layer X-Ray · Spatial AI</span>
+          <span>46 Passing Tests · Live Quotation &amp; WhatsApp Checkout</span>
         </div>
       </div>
     </div>
@@ -1566,6 +1565,45 @@
     </div>
 
   </div>
+
+  <!-- ══ OTHER WORK SECTION ══ -->
+  <section id="other-work" aria-label="Other work" style="border-bottom: 1px solid var(--wire);">
+    <div class="sec-hd">
+      <button type="button" id="otherWorkBtn" onclick="toggleOtherWork()" aria-expanded="false" style="display:inline-flex; align-items:center; gap:8px; padding:6px 14px; background:var(--s1); border:1px solid var(--wire); border-radius:2px; font-family:var(--mono); font-size:11px; font-weight:bold; letter-spacing:0.1em; text-transform:uppercase; color:var(--text); cursor:pointer;">
+        <span>Other work</span>
+        <span id="otherWorkIcon" style="color:var(--accent);">+</span>
+      </button>
+      <span class="sec-ct">2 External Links</span>
+    </div>
+    <div id="otherWorkPanel" style="display:none; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); border-top:1px solid var(--wire); background:var(--s1);">
+      <a href="https://room-resv.vercel.app/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 24px; border-right:1px solid var(--wire); text-decoration:none; color:var(--text);">
+        <div>
+          <div style="font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent2); margin-bottom:4px;">Web App · Vercel + Upstash Redis</div>
+          <div style="font-family:var(--display); font-size:20px; font-weight:600;">Delta Indonesia Group — Sistem Reservasi Ruangan</div>
+        </div>
+        <span style="font-family:var(--mono); font-size:12px; color:var(--accent);">↗</span>
+      </a>
+      <a href="https://kopas-website.vercel.app/en" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 24px; text-decoration:none; color:var(--text);">
+        <div>
+          <div style="font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent2); margin-bottom:4px;">Productized Agency · Storefront</div>
+          <div style="font-family:var(--display); font-size:20px; font-weight:600;">Kode Pagi Studio — Fixed-Price Websites, Brands &amp; SaaS</div>
+        </div>
+        <span style="font-family:var(--mono); font-size:12px; color:var(--accent);">↗</span>
+      </a>
+    </div>
+  </section>
+  <script>
+    function toggleOtherWork() {
+      var panel = document.getElementById('otherWorkPanel');
+      var btn = document.getElementById('otherWorkBtn');
+      var icon = document.getElementById('otherWorkIcon');
+      if (!panel) return;
+      var isOpen = panel.style.display === 'grid';
+      panel.style.display = isOpen ? 'none' : 'grid';
+      if (btn) btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      if (icon) icon.textContent = isOpen ? '+' : '−';
+    }
+  </script>
 
   <!-- ══ STANDALONE BRAND GUIDELINES SECTION ══ -->
   <section id="brand-guidelines" aria-label="Makna Works Brand Guidelines">
@@ -1882,15 +1920,15 @@
       },
       */
       6: {
-        cat: 'Spatial AI & GIS Analytics',
-        title: 'Geopetak Aerial AI',
-        sub: 'Vue 3 · Spatial AI X-Ray · GSAP · Aerial Rasters · Aerial Sample',
+        cat: 'Commercial Platform & Quote Engine',
+        title: 'Kode Pagi Studio',
+        sub: 'Next.js 16 · Supabase RLS · Server-Recomputed Pricing · pdf-lib A4 Export',
         year: '2026',
-        link: 'projects/geopetak/index.html?v=20261125',
-        prob: 'Land and spatial inspection required manual satellite imagery comparison across fragmented datasets.',
-        think: 'Built a 3-layer spatial inspection tool (Saturated, X-Ray, Wireframe Mesh) featuring smooth cross-dissolve reveals using GSAP.',
-        exec: 'Vue 3, Tailwind CSS, GSAP, high-resolution aerial rasters, and spatial tile inspection controls with Aerial Photo sample.',
-        res: 'Seamless sub-second multi-spectrum imagery inspection, zero frame drops on 4K displays, and instant land contour defect identification.'
+        link: 'https://kopas-website.vercel.app/',
+        prob: 'Agency pricing and delivery schedules often hide behind vague contact forms, causing slow scoping and untrusted client estimates.',
+        think: 'Engineered a bilingual storefront where server-side Supabase rules recompute fixed IDR totals, proportional working-day schedules, and negotiation terms.',
+        exec: 'Next.js 16 App Router, TypeScript, Tailwind CSS v4, Supabase Postgres RLS + rate limiting, pdf-lib 2-page A4 export, and Playwright/Vitest TDD.',
+        res: '46 automated tests passing, deterministic working-day math across 9 service tiers, zero browser-tampered prices, and instant WhatsApp + PDF handover.'
       },
       7: {
         cat: '3D Web & Interactive Vault',
@@ -1940,6 +1978,10 @@
           liveBtn.style.display = 'inline-flex';
           liveBtn.href = 'projects/tata/index.html';
           liveBtn.innerHTML = '⚡ Launch Live TATA$ 3D Showcase ↗';
+        } else if (id === 6) {
+          liveBtn.style.display = 'inline-flex';
+          liveBtn.href = 'https://kopas-website.vercel.app/';
+          liveBtn.innerHTML = '⚡ Launch Live Kode Pagi Studio ↗';
         } else {
           liveBtn.style.display = 'none';
         }
