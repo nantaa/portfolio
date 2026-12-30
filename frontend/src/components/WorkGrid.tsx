@@ -518,11 +518,11 @@ export default function WorkGrid({ projects }: WorkGridProps) {
             <span>Other work</span>
             <span className="text-[var(--accent)] text-xs leading-none">{otherWorkOpen ? "−" : "+"}</span>
           </button>
-          <span className="sec-ct">2 Live Deployments</span>
+          <span className="sec-ct">3 Live Deployments</span>
         </div>
         {otherWorkOpen && (
           <div className="px-[18px] sm:px-[52px] py-6 border-t border-[var(--wire)] bg-[var(--s1)]">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <a
                 href="https://room-resv.vercel.app/"
                 target="_blank"
@@ -543,6 +543,36 @@ export default function WorkGrid({ projects }: WorkGridProps) {
                 <div className="flex items-center justify-between pt-3 border-t border-[var(--wire)]">
                   <span className="font-mono text-[11px] text-[var(--muted)]">room-resv.vercel.app</span>
                   <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] bg-[var(--s1)] border border-[var(--wire)] group-hover:border-[var(--accent)] font-mono text-[11px] font-semibold text-[var(--accent)]">
+                    Visit Live ↗
+                  </span>
+                </div>
+              </a>
+
+              <a
+                href="https://it-ticketing-delta.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex flex-col justify-between gap-4 p-6 bg-[var(--bg)] border border-[var(--wire)] hover:border-[var(--accent)] rounded-[4px] transition-all duration-200 hover:-translate-y-0.5 no-underline text-[var(--text)]"
+              >
+                <div className="space-y-2">
+                  <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-[var(--accent2)]">
+                    Web App · Next.js 16 + Neon
+                  </div>
+                  <div className="font-serif text-[22px] font-semibold leading-snug">
+                    Delta Ticketing — IT, UI/UX &amp; DKV Queue Portal
+                  </div>
+                  <p className="text-[13px] text-[var(--muted)] leading-relaxed m-0">
+                    Internal ticketing on Neon PostgreSQL with K3 flyer briefs, 115 verified courses, and 3 team queues.
+                  </p>
+                </div>
+                <div className="flex items-center justify-between gap-2 pt-3 border-t border-[var(--wire)]">
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className="font-mono text-[11px] text-[var(--muted)] truncate">it-ticketing-delta.vercel.app</span>
+                    <span className="shrink-0 font-mono text-[9.5px] uppercase tracking-wider text-[var(--muted)] border border-[var(--wire)] px-1.5 py-0.5 rounded-[2px]">
+                      Login Required
+                    </span>
+                  </div>
+                  <span className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] bg-[var(--s1)] border border-[var(--wire)] group-hover:border-[var(--accent)] font-mono text-[11px] font-semibold text-[var(--accent)]">
                     Visit Live ↗
                   </span>
                 </div>
