@@ -506,45 +506,41 @@ export default function WorkGrid({ projects }: WorkGridProps) {
       </div>
 
       {/* Other Work Section */}
-      <section id="other-work" aria-label="Other work" className="border-b border-[var(--wire)]">
+      <section id="other-work" aria-label="Other work">
         <div className="sec-hd">
           <button
             type="button"
             onClick={() => setOtherWorkOpen((v) => !v)}
             aria-expanded={otherWorkOpen}
-            className="inline-flex items-center gap-2.5 px-4 py-2 bg-[var(--s1)] hover:bg-[var(--wire)] border border-[var(--wire)] rounded-[3px] font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--text)] cursor-pointer transition-colors"
+            className="ow-btn"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)]"></span>
+            <span className="ow-btn-dot"></span>
             <span>Other work</span>
-            <span className="text-[var(--accent)] text-xs leading-none">{otherWorkOpen ? "−" : "+"}</span>
+            <span className="ow-btn-sign">{otherWorkOpen ? "−" : "+"}</span>
           </button>
           <span className="sec-ct">3 Live Deployments</span>
         </div>
         {otherWorkOpen && (
-          <div className="px-[18px] sm:px-[52px] py-6 border-t border-[var(--wire)] bg-[var(--s1)]">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="ow-panel">
+            <div className="ow-grid">
               <a
                 href="https://room-resv.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col justify-between gap-4 p-6 bg-[var(--bg)] border border-[var(--wire)] hover:border-[var(--accent)] rounded-[4px] transition-all duration-200 hover:-translate-y-0.5 no-underline text-[var(--text)]"
+                className="ow-card"
               >
-                <div className="space-y-2">
-                  <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-[var(--accent2)]">
-                    Web App · Vercel + Upstash Redis
-                  </div>
-                  <div className="font-serif text-[22px] font-semibold leading-snug">
+                <div className="ow-card-body">
+                  <div className="ow-card-tag">Web App · Vercel + Upstash Redis</div>
+                  <div className="ow-card-title">
                     Delta Indonesia Group — Sistem Reservasi Ruangan
                   </div>
-                  <p className="text-[13px] text-[var(--muted)] leading-relaxed m-0">
+                  <p className="ow-card-desc">
                     Visual room &amp; training timeline with slot takeover requests, role tags, and reservation log export.
                   </p>
                 </div>
-                <div className="flex items-center justify-between pt-3 border-t border-[var(--wire)]">
-                  <span className="font-mono text-[11px] text-[var(--muted)]">room-resv.vercel.app</span>
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] bg-[var(--s1)] border border-[var(--wire)] group-hover:border-[var(--accent)] font-mono text-[11px] font-semibold text-[var(--accent)]">
-                    Visit Live ↗
-                  </span>
+                <div className="ow-card-foot">
+                  <span className="ow-card-host">room-resv.vercel.app</span>
+                  <span className="ow-visit">Visit Live ↗</span>
                 </div>
               </a>
 
@@ -552,29 +548,23 @@ export default function WorkGrid({ projects }: WorkGridProps) {
                 href="https://it-ticketing-delta.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col justify-between gap-4 p-6 bg-[var(--bg)] border border-[var(--wire)] hover:border-[var(--accent)] rounded-[4px] transition-all duration-200 hover:-translate-y-0.5 no-underline text-[var(--text)]"
+                className="ow-card"
               >
-                <div className="space-y-2">
-                  <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-[var(--accent2)]">
-                    Web App · Next.js 16 + Neon
-                  </div>
-                  <div className="font-serif text-[22px] font-semibold leading-snug">
+                <div className="ow-card-body">
+                  <div className="ow-card-tag">Web App · Next.js 16 + Neon</div>
+                  <div className="ow-card-title">
                     Delta Ticketing — IT, UI/UX &amp; DKV Queue Portal
                   </div>
-                  <p className="text-[13px] text-[var(--muted)] leading-relaxed m-0">
+                  <p className="ow-card-desc">
                     Internal ticketing on Neon PostgreSQL with K3 flyer briefs, 115 verified courses, and 3 team queues.
                   </p>
                 </div>
-                <div className="flex items-center justify-between gap-2 pt-3 border-t border-[var(--wire)]">
-                  <div className="flex items-center gap-2 min-w-0">
-                    <span className="font-mono text-[11px] text-[var(--muted)] truncate">it-ticketing-delta.vercel.app</span>
-                    <span className="shrink-0 font-mono text-[9.5px] uppercase tracking-wider text-[var(--muted)] border border-[var(--wire)] px-1.5 py-0.5 rounded-[2px]">
-                      Login Required
-                    </span>
+                <div className="ow-card-foot">
+                  <div className="ow-card-host-wrap">
+                    <span className="ow-card-host">it-ticketing-delta.vercel.app</span>
+                    <span className="ow-badge">Login Required</span>
                   </div>
-                  <span className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] bg-[var(--s1)] border border-[var(--wire)] group-hover:border-[var(--accent)] font-mono text-[11px] font-semibold text-[var(--accent)]">
-                    Visit Live ↗
-                  </span>
+                  <span className="ow-visit">Visit Live ↗</span>
                 </div>
               </a>
 
@@ -582,24 +572,20 @@ export default function WorkGrid({ projects }: WorkGridProps) {
                 href="https://kopas-website.vercel.app/en"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col justify-between gap-4 p-6 bg-[var(--bg)] border border-[var(--wire)] hover:border-[var(--accent)] rounded-[4px] transition-all duration-200 hover:-translate-y-0.5 no-underline text-[var(--text)]"
+                className="ow-card"
               >
-                <div className="space-y-2">
-                  <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.1em] text-[var(--accent2)]">
-                    Productized Agency · Storefront
-                  </div>
-                  <div className="font-serif text-[22px] font-semibold leading-snug">
+                <div className="ow-card-body">
+                  <div className="ow-card-tag">Productized Agency · Storefront</div>
+                  <div className="ow-card-title">
                     Kode Pagi Studio — Fixed-Price Websites, Brands &amp; SaaS
                   </div>
-                  <p className="text-[13px] text-[var(--muted)] leading-relaxed m-0">
+                  <p className="ow-card-desc">
                     Fixed-price digital studio storefront with interactive configurator and live quotation engine.
                   </p>
                 </div>
-                <div className="flex items-center justify-between pt-3 border-t border-[var(--wire)]">
-                  <span className="font-mono text-[11px] text-[var(--muted)]">kopas-website.vercel.app</span>
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[2px] bg-[var(--s1)] border border-[var(--wire)] group-hover:border-[var(--accent)] font-mono text-[11px] font-semibold text-[var(--accent)]">
-                    Visit Live ↗
-                  </span>
+                <div className="ow-card-foot">
+                  <span className="ow-card-host">kopas-website.vercel.app</span>
+                  <span className="ow-visit">Visit Live ↗</span>
                 </div>
               </a>
             </div>
